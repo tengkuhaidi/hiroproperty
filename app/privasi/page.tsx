@@ -85,9 +85,32 @@ export default function PrivasiPage() {
             </p>
           </div>
 
-          {/* 6. Data Controller Contact */}
+          {/* 7. Google API Services */}
           <div className="py-8">
-            <h3 className="font-display text-xl text-[#14130F] mb-3">6. Data Controller Contact</h3>
+            <h3 className="font-display text-xl text-[#14130F] mb-3">6. Google API Services &amp; Limited Use</h3>
+            <p>
+              Our internal agent application (&ldquo;Hiro Property Agent&rdquo;) connects to a Google account only when the account
+              owner authorises it through Google sign-in. It requests two permission scopes:{' '}
+              <code>spreadsheets</code> and <code>drive.file</code>.
+            </p>
+            <ul className="list-disc pl-5 mt-2 space-y-1">
+              <li>Access is limited to Google Sheets the user creates with the app or explicitly shares with it, and to Drive files created by the app.</li>
+              <li>Data from Google APIs is used only to record and display the agency&rsquo;s own internal property, blast and bookkeeping tables.</li>
+              <li>It is never sold, never shared with third parties, never used for advertising, and never used to train or improve generalised AI/ML models.</li>
+              <li>The OAuth token is stored encrypted on our own server; the user can revoke access at any time at myaccount.google.com/permissions, and may ask us to delete stored data.</li>
+            </ul>
+            <p className="mt-2">
+              Use of information received from Google APIs adheres to the{' '}
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" className="text-[#A8814F] underline" target="_blank" rel="noopener noreferrer">
+                Google API Services User Data Policy
+              </a>
+              , including its Limited Use requirements.
+            </p>
+          </div>
+
+          {/* 7. Data Controller Contact */}
+          <div className="py-8">
+            <h3 className="font-display text-xl text-[#14130F] mb-3">7. Data Controller Contact</h3>
             <p>
               PT Hiro Properti Indonesia<br />
               Attn: Privacy Compliance Team (Private Client Desk)<br />
